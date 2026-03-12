@@ -1,0 +1,7 @@
+node_modules/
+.next/
+.env
+service-account.json
+__pycache__/
+storage/
+token.txt
